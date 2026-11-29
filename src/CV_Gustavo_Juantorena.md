@@ -1,5 +1,5 @@
 # Gustavo Ezequiel Juantorena
-**Data Scientist | Machine Learning Researcher | Neurocientífico Computacional**
+**Technical Project Manager | Data Scientist | Neurocientífico Computacional**
 
 gjuantorena@gmail.com | [LinkedIn](https://www.linkedin.com/in/gustavo-juantorena/) | [GitHub](https://github.com/GEJ1) | [Website](https://gustavojuantorena.com/) | [Google Scholar](https://scholar.google.com/citations?user=gcAKY2IAAAAJ&hl=en)
 
@@ -7,14 +7,24 @@ gjuantorena@gmail.com | [LinkedIn](https://www.linkedin.com/in/gustavo-juantoren
 
 ## Perfil Profesional
 
-Data Scientist y Neurocientífico con enfoque interdisciplinario, cursando la etapa final del Doctorado en Ciencias de la Computación (UBA). Especializado en **análisis de comportamiento, eye-tracking y Machine Learning aplicados a la psiquiatría computacional**. Mi experiencia abarca desde el modelado predictivo y procesamiento avanzado de señales psicofisiológicas y trayectorias hasta el desarrollo de herramientas Open Source. Apasionado por traducir problemas complejos del comportamiento humano en soluciones basadas en datos, comunicarlas efectivamente y crear productos de software útiles y escalables.
+Data Scientist y Neurocientífico con enfoque interdisciplinario, Doctor en Ciencias de la Computación (UBA, defendido en 2026 con calificación Sobresaliente). Actualmente lidero proyectos de tecnología en evaluación educativa en el Laboratorio de Inteligencia Artificial Aplicada (LIAA, UBA-CONICET), desde la definición del producto hasta la entrega. Especializado en **análisis de comportamiento, eye-tracking y Machine Learning aplicados a la psiquiatría computacional**. Mi experiencia abarca desde el modelado predictivo y procesamiento avanzado de señales psicofisiológicas y trayectorias hasta el desarrollo de herramientas Open Source. Apasionado por traducir problemas complejos del comportamiento humano en soluciones basadas en datos, comunicarlas efectivamente y crear productos de software útiles y escalables.
 
 ---
 
 ## Experiencia Relevante
 
 
-### Investigador en Formación (Doctorando en Ciencias de la Computación)
+### Technical Project Manager
+**Laboratorio de Inteligencia Artificial Aplicada (LIAA, ICC, UBA-CONICET)** | *Abr. 2026 - Actualidad*
+
+
+*   **Evaluación educativa:** Lidero proyectos de tecnología en evaluación educativa, desde la definición del producto hasta la entrega, como puente entre la investigación y la ingeniería.
+
+*   **Alcance:** Plataformas digitales donde los estudiantes rinden evaluaciones a gran escala, reportes de resultados para escuelas y autoridades educativas, y los procesos de datos que los conectan.
+
+
+
+### Investigador Doctoral (Doctorado en Ciencias de la Computación)
 **Laboratorio de Inteligencia Artificial Aplicada (LIAA, ICC, UBA-CONICET)** | *2020 - 2026*
 
 
@@ -23,6 +33,8 @@ Data Scientist y Neurocientífico con enfoque interdisciplinario, cursando la et
 *   **Modelado Predictivo:** Uso de Machine Learning para clasificar y entender el algoritmo detrás de la ejecución de tareas complejas en pacientes. Ingeniería de features a partir de mediciones de alta precisión (hand & eye tracking).
 
 *   **Desarrollo Web Experimental:** Implementación de evaluaciones cognitivas remotas mediante eye-tracking por cámara web, desarrollando soluciones para capturar datos en el navegador.
+
+*   **Estadía como Doctorando Visitante:** Global Brain Health Institute, Trinity College Dublin, Irlanda (mayo 2024), donde presenté mi trabajo ante investigadores, doctorandos y posdoctorandos.
 
 *   *Financiamiento: Beca de Doctorado CONICET.*
 
@@ -66,7 +78,7 @@ Data Scientist y Neurocientífico con enfoque interdisciplinario, cursando la et
 
 *   **Docencia en Machine Learning:** Docente en la Diplomatura en Neurociencias Cognitivas (NeuroTransmitiendo). Docente auxiliar en el "Taller de Tesis I" (Maestría en Data Mining, UBA).
 
-*   **Docencia en Programación:** Docente y desarrollador de material en cursos de Python (**Instituto Humai**). Instructor de *Data Wrangling* y *Visualización de datos con Python* (**Instituto CPE**, remoto, Uruguay), y del curso "Análisis y visualización de datos con Python" (**SAN** 2022).
+*   **Docencia en Programación:** Docente y desarrollador de material en cursos de Python (**Instituto Humai**). Instructor de *Data Wrangling* y *Visualización de datos con Python* (**Instituto CPE**, remoto, Uruguay), del curso "Análisis y visualización de datos con Python" (**SAN** 2022) y de "Exactas Programa" (Python, FCEyN-UBA, 2022).
 
 
 
@@ -86,7 +98,7 @@ Data Scientist y Neurocientífico con enfoque interdisciplinario, cursando la et
 
 
 *   **Doctorado en Ciencias de la Computación** | UBA (2020 - 2026)
-    * Tema: *Psiquiatría computacional: diferencias individuales e identificación de déficits de funciones ejecutivas.*
+    * Tesis: *Psiquiatría Computacional: Diferencias individuales e identificación de déficits en funciones ejecutivas a partir de patrones de trayectorias visuales y manuales.* Defendida en octubre de 2026 con calificación Sobresaliente.
 
 *   **Licenciatura en Ciencias Biológicas (Orientación Neurociencias)** | UBA (2011 - 2019)
     * Promedio: 7.96 / 10. Tesis en el Lab. de Inteligencia Artificial Aplicada.
@@ -105,11 +117,11 @@ Data Scientist y Neurocientífico con enfoque interdisciplinario, cursando la et
 **Mentoría y Co-dirección de Tesis (Licenciatura en Ciencias de la Computación, UBA):**
 
 
-*   **Francisco Figari:** *Aplicabilidad de eye-tracking web remoto al diagnóstico neuropsicológico* (defendida 2022).
+*   **Francisco Figari:** *Aplicabilidad de eye tracking web remoto al diagnóstico de condiciones neuropsicológicas* (defendida 2022).
 
-*   **Agustín Penas:** *Detección automática de eventos de eye-tracking* (defendida 2026).
+*   **Agustín Penas:** *Eye-tracking remoto: Detección automática de eventos y mejoras en la performance* (defendida 2026).
 
-*   **Gianluca Capelo:** *Predicción de diferencias individuales en funciones ejecutivas mediante ML* (defendida 2026).
+*   **Gianluca Capelo:** *Predicción de funciones ejecutivas con aprendizaje automático: Estudios de caso en cohortes online y contexto clínico presencial* (defendida 2026).
 
 
 **Jurado de Tesis:**
@@ -136,19 +148,21 @@ Data Scientist y Neurocientífico con enfoque interdisciplinario, cursando la et
 *(Para la lista completa de papers y pósters referirse a Google Scholar)*
 
 
-1.  **Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Ibáñez, A., Petroni, A., Berrios, W., Fernández, M. C., & Kamienkowski, J. E. (2026). *Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the Trail Making Test.* **Scientific Reports (Nature)**. [https://doi.org/10.1038/s41598-026-62955-9](https://doi.org/10.1038/s41598-026-62955-9)
+1.  **Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Ibáñez, A., Petroni, A., Berrios, W., Fernández, M. C., & Kamienkowski, J. E. (2026). *Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the Trail Making Test.* **Scientific Reports (Nature)**, 16. [https://doi.org/10.1038/s41598-026-62955-9](https://doi.org/10.1038/s41598-026-62955-9)
 
 2.  Verón, G. L., **Juantorena, G. E.**, Keller, G., Crivelli, L., & Kamienkowski, J. E. (2026). *Eye tracking as a diagnostic tool in Alzheimer's disease, mild cognitive impairment, and related dementias: a systematic review.* **Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring**, 18(1), e70238.
 
-3.  Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* **Alzheimer's & Dementia**, 20(S2), e087333.
+3.  **Juantorena, G. E.**, Capelo, G., & Kamienkowski, J. E. (2026). *Beyond completion time: predicting individual differences in executive functions using cursor trajectory features in an online Trail Making Test.* **bioRxiv**.
 
 4.  **Juantorena, G. E.**, Gauder, L., Laciana, P., Ferrer, L., & Kamienkowski, J. E. (2025). *DataPruebas: An Online Platform for Data Collection.* **Simposio Argentino de Inteligencia Artificial y Ciencia de Datos (ASAID 2025)-JAIIO 54**.
 
-5.  **Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications).
+5.  Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* **Alzheimer's & Dementia**, 20(S2), e087333.
 
-6.  **Juantorena, G. E.**, Figari, F., Petroni, A., & Kamienkowski, J. E. (2023). *Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study.* **bioRxiv**.
+6.  **Juantorena, G. E.**, Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications).
 
-7.  Linari, I.\*, **Juantorena, G. E.\***, Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2022). *Unveiling Trail Making Test: visual and manual trajectories indexing multiple executive processes.* **Scientific Reports (Nature)**, 12(1), 14265. (\*Primera autoría compartida).
+7.  **Juantorena, G. E.**, Figari, F., Petroni, A., & Kamienkowski, J. E. (2023). *Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study.* **bioRxiv**.
+
+8.  Linari, I.\*, **Juantorena, G. E.\***, Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2022). *Unveiling Trail Making Test: visual and manual trajectories indexing multiple executive processes.* **Scientific Reports (Nature)**, 12(1), 14265. (\*Primera autoría compartida).
 
 
 ---

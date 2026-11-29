@@ -1,5 +1,5 @@
 # Gustavo Ezequiel Juantorena
-**Data Scientist | Machine Learning Researcher | Computational Neuroscientist**
+**Technical Project Manager | Data Scientist | Computational Neuroscientist**
 
 gjuantorena@gmail.com | [LinkedIn](https://www.linkedin.com/in/gustavo-juantorena/) | [GitHub](https://github.com/GEJ1) | [Website](https://gustavojuantorena.com/) | [Google Scholar](https://scholar.google.com/citations?user=gcAKY2IAAAAJ&hl=en)
 
@@ -7,14 +7,24 @@ gjuantorena@gmail.com | [LinkedIn](https://www.linkedin.com/in/gustavo-juantoren
 
 ## Professional Profile
 
-Interdisciplinary Data Scientist and Neuroscientist, currently in the final stage of a Ph.D. in Computer Science (University of Buenos Aires). Specialized in **behavioral analysis, eye-tracking, and Machine Learning applied to computational psychiatry**. My experience ranges from predictive modeling and advanced processing of psychophysiological signals and trajectories to Open Source software development. Passionate about translating complex human behavior problems into data-driven solutions, communicating them effectively, and building valuable, scalable software products.
+Interdisciplinary Data Scientist and Neuroscientist with a Ph.D. in Computer Science (University of Buenos Aires, defended 2026 with highest honors). I currently lead technology projects in educational assessment at the Applied Artificial Intelligence Lab (LIAA, UBA-CONICET), from product definition to delivery. Specialized in **behavioral analysis, eye-tracking, and Machine Learning applied to computational psychiatry**. My experience ranges from predictive modeling and advanced processing of psychophysiological signals and trajectories to Open Source software development. Passionate about translating complex human behavior problems into data-driven solutions, communicating them effectively, and building valuable, scalable software products.
 
 ---
 
 ## Relevant Experience
 
 
-### Graduate Researcher (Ph.D. Candidate in Computer Science)
+### Technical Project Manager
+**Applied Artificial Intelligence Lab (LIAA, ICC, UBA-CONICET)** | *Apr 2026 - Present*
+
+
+*   **Educational assessment:** Lead technology projects in educational assessment, from product definition to delivery, bridging research and engineering.
+
+*   **Scope:** Digital platforms where students take assessments at scale, results reports for schools and education authorities, and the data pipelines in between.
+
+
+
+### Doctoral Researcher (Ph.D. in Computer Science)
 **Applied Artificial Intelligence Lab (LIAA, ICC, UBA-CONICET)** | *2020 - 2026*
 
 
@@ -23,6 +33,8 @@ Interdisciplinary Data Scientist and Neuroscientist, currently in the final stag
 *   **Predictive Modeling:** Application of Machine Learning to classify and understand the algorithm behind complex task execution in patients. Feature engineering derived from high-precision measurements (hand & eye tracking).
 
 *   **Experimental Web Development:** Implementation of remote cognitive assessments via webcam eye-tracking, developing custom browser-based data capture solutions.
+
+*   **Visiting Ph.D. Student:** Global Brain Health Institute, Trinity College Dublin, Ireland (May 2024), where I presented my work to researchers and Ph.D. and postdoctoral students.
 
 *   *Funding: CONICET Doctoral Fellowship.*
 
@@ -66,7 +78,7 @@ Interdisciplinary Data Scientist and Neuroscientist, currently in the final stag
 
 *   **Machine Learning Instructor:** Teacher in the Cognitive Neurosciences Diploma (NeuroTransmitiendo). Teaching Assistant for "Thesis Workshop I" (Master's in Data Mining and Knowledge Discovery, UBA).
 
-*   **Programming Instructor:** Teacher and material developer for Python courses (**Instituto Humai**). Instructor of *Data Wrangling* and *Data Visualization with Python* (**Instituto CPE**, remote, Uruguay), and the "Data Analysis and Visualization with Python" course (**SAN** 2022).
+*   **Programming Instructor:** Teacher and material developer for Python courses (**Instituto Humai**). Instructor of *Data Wrangling* and *Data Visualization with Python* (**Instituto CPE**, remote, Uruguay), the "Data Analysis and Visualization with Python" course (**SAN** 2022), and "Exactas Programa" (Python, FCEyN-UBA, 2022).
 
 
 
@@ -86,7 +98,7 @@ Interdisciplinary Data Scientist and Neuroscientist, currently in the final stag
 
 
 *   **Ph.D. in Computer Science** | UBA (2020 - 2026)
-    * Topic: *Computational psychiatry: individual differences and identification of executive function deficits.*
+    * Thesis: *Psiquiatría Computacional: Diferencias individuales e identificación de déficits en funciones ejecutivas a partir de patrones de trayectorias visuales y manuales.* Defended October 2026 with highest honors (Sobresaliente).
 
 *   **B.S. in Biological Sciences (Neurosciences track)** | UBA (2011 - 2019)
     * GPA: 7.96 / 10. Thesis conducted at the Applied Artificial Intelligence Lab.
@@ -105,11 +117,11 @@ Interdisciplinary Data Scientist and Neuroscientist, currently in the final stag
 **Mentorship and Co-direction of Theses (B.S. in Computer Science, UBA):**
 
 
-*   **Francisco Figari:** *Applicability of remote web eye-tracking to neuropsychological diagnosis* (Defended 2022).
+*   **Francisco Figari:** *Aplicabilidad de eye tracking web remoto al diagnóstico de condiciones neuropsicológicas* (Defended 2022).
 
-*   **Agustín Penas:** *Automatic detection of eye-tracking events* (Defended 2026).
+*   **Agustín Penas:** *Eye-tracking remoto: Detección automática de eventos y mejoras en la performance* (Defended 2026).
 
-*   **Gianluca Capelo:** *Prediction of individual differences in executive functions using ML* (Defended 2026).
+*   **Gianluca Capelo:** *Predicción de funciones ejecutivas con aprendizaje automático: Estudios de caso en cohortes online y contexto clínico presencial* (Defended 2026).
 
 
 **Thesis Committee Member (Jury):**
@@ -136,19 +148,21 @@ Interdisciplinary Data Scientist and Neuroscientist, currently in the final stag
 *(For the complete list of papers and posters refer to Google Scholar)*
 
 
-1.  **Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Ibáñez, A., Petroni, A., Berrios, W., Fernández, M. C., & Kamienkowski, J. E. (2026). *Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the Trail Making Test.* In **Scientific Reports (Nature)**. [https://doi.org/10.1038/s41598-026-62955-9](https://doi.org/10.1038/s41598-026-62955-9)
+1.  **Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Ibáñez, A., Petroni, A., Berrios, W., Fernández, M. C., & Kamienkowski, J. E. (2026). *Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the Trail Making Test.* In **Scientific Reports (Nature)**, 16. [https://doi.org/10.1038/s41598-026-62955-9](https://doi.org/10.1038/s41598-026-62955-9)
 
 2.  Verón, G. L., **Juantorena, G. E.**, Keller, G., Crivelli, L., & Kamienkowski, J. E. (2026). *Eye tracking as a diagnostic tool in Alzheimer's disease, mild cognitive impairment, and related dementias: a systematic review.* In **Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring**, 18(1), e70238.
 
-3.  Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* In **Alzheimer's & Dementia**, 20(S2), e087333.
+3.  **Juantorena, G. E.**, Capelo, G., & Kamienkowski, J. E. (2026). *Beyond completion time: predicting individual differences in executive functions using cursor trajectory features in an online Trail Making Test.* In **bioRxiv**.
 
 4.  **Juantorena, G. E.**, Gauder, L., Laciana, P., Ferrer, L., & Kamienkowski, J. E. (2025). *DataPruebas: An Online Platform for Data Collection.* In **Argentine Symposium on Artificial Intelligence and Data Science (ASAID 2025)-JAIIO 54**.
 
-5.  **Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* In **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications).
+5.  Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* In **Alzheimer's & Dementia**, 20(S2), e087333.
 
-6.  **Juantorena, G. E.**, Figari, F., Petroni, A., & Kamienkowski, J. E. (2023). *Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study.* In **bioRxiv**.
+6.  **Juantorena, G. E.**, Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* In **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications).
 
-7.  Linari, I.\*, **Juantorena, G. E.\***, Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2022). *Unveiling Trail Making Test: visual and manual trajectories indexing multiple executive processes.* In **Scientific Reports (Nature)**, 12(1), 14265. (\*Shared first authorship).
+7.  **Juantorena, G. E.**, Figari, F., Petroni, A., & Kamienkowski, J. E. (2023). *Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study.* In **bioRxiv**.
+
+8.  Linari, I.\*, **Juantorena, G. E.\***, Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2022). *Unveiling Trail Making Test: visual and manual trajectories indexing multiple executive processes.* In **Scientific Reports (Nature)**, 12(1), 14265. (\*Shared first authorship).
 
 
 ---

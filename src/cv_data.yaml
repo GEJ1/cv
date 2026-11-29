@@ -10,8 +10,8 @@ contact:
     es: "Buenos Aires, Argentina | Disponibilidad para relocalización/remoto según conveniencia."
 
 titles:
-  en: "Data Scientist | Machine Learning Researcher | Computational Neuroscientist"
-  es: "Data Scientist | Machine Learning Researcher | Neurocientífico Computacional"
+  en: "Technical Project Manager | Data Scientist | Computational Neuroscientist"
+  es: "Technical Project Manager | Data Scientist | Neurocientífico Computacional"
 
 headers:
   profile:
@@ -31,14 +31,32 @@ headers:
     es: "Habilidades Técnicas"
 
 profile:
-  en: "Interdisciplinary Data Scientist and Neuroscientist, currently in the final stage of a Ph.D. in Computer Science (University of Buenos Aires). Specialized in **behavioral analysis, eye-tracking, and Machine Learning applied to computational psychiatry**. My experience ranges from predictive modeling and advanced processing of psychophysiological signals and trajectories to Open Source software development. Passionate about translating complex human behavior problems into data-driven solutions, communicating them effectively, and building valuable, scalable software products."
-  es: "Data Scientist y Neurocientífico con enfoque interdisciplinario, cursando la etapa final del Doctorado en Ciencias de la Computación (UBA). Especializado en **análisis de comportamiento, eye-tracking y Machine Learning aplicados a la psiquiatría computacional**. Mi experiencia abarca desde el modelado predictivo y procesamiento avanzado de señales psicofisiológicas y trayectorias hasta el desarrollo de herramientas Open Source. Apasionado por traducir problemas complejos del comportamiento humano en soluciones basadas en datos, comunicarlas efectivamente y crear productos de software útiles y escalables."
+  en: "Interdisciplinary Data Scientist and Neuroscientist with a Ph.D. in Computer Science (University of Buenos Aires, defended 2026 with highest honors). I currently lead technology projects in educational assessment at the Applied Artificial Intelligence Lab (LIAA, UBA-CONICET), from product definition to delivery. Specialized in **behavioral analysis, eye-tracking, and Machine Learning applied to computational psychiatry**. My experience ranges from predictive modeling and advanced processing of psychophysiological signals and trajectories to Open Source software development. Passionate about translating complex human behavior problems into data-driven solutions, communicating them effectively, and building valuable, scalable software products."
+  es: "Data Scientist y Neurocientífico con enfoque interdisciplinario, Doctor en Ciencias de la Computación (UBA, defendido en 2026 con calificación Sobresaliente). Actualmente lidero proyectos de tecnología en evaluación educativa en el Laboratorio de Inteligencia Artificial Aplicada (LIAA, UBA-CONICET), desde la definición del producto hasta la entrega. Especializado en **análisis de comportamiento, eye-tracking y Machine Learning aplicados a la psiquiatría computacional**. Mi experiencia abarca desde el modelado predictivo y procesamiento avanzado de señales psicofisiológicas y trayectorias hasta el desarrollo de herramientas Open Source. Apasionado por traducir problemas complejos del comportamiento humano en soluciones basadas en datos, comunicarlas efectivamente y crear productos de software útiles y escalables."
 
 experience:
+  - id: "technical_project_manager"
+    title:
+      en: "Technical Project Manager"
+      es: "Technical Project Manager"
+    company:
+      en: "Applied Artificial Intelligence Lab (LIAA, ICC, UBA-CONICET)"
+      es: "Laboratorio de Inteligencia Artificial Aplicada (LIAA, ICC, UBA-CONICET)"
+    period:
+      en: "Apr 2026 - Present"
+      es: "Abr. 2026 - Actualidad"
+    highlights:
+      en:
+        - "**Educational assessment:** Lead technology projects in educational assessment, from product definition to delivery, bridging research and engineering."
+        - "**Scope:** Digital platforms where students take assessments at scale, results reports for schools and education authorities, and the data pipelines in between."
+      es:
+        - "**Evaluación educativa:** Lidero proyectos de tecnología en evaluación educativa, desde la definición del producto hasta la entrega, como puente entre la investigación y la ingeniería."
+        - "**Alcance:** Plataformas digitales donde los estudiantes rinden evaluaciones a gran escala, reportes de resultados para escuelas y autoridades educativas, y los procesos de datos que los conectan."
+
   - id: "graduate_researcher"
     title:
-      en: "Graduate Researcher (Ph.D. Candidate in Computer Science)"
-      es: "Investigador en Formación (Doctorando en Ciencias de la Computación)"
+      en: "Doctoral Researcher (Ph.D. in Computer Science)"
+      es: "Investigador Doctoral (Doctorado en Ciencias de la Computación)"
     company:
       en: "Applied Artificial Intelligence Lab (LIAA, ICC, UBA-CONICET)"
       es: "Laboratorio de Inteligencia Artificial Aplicada (LIAA, ICC, UBA-CONICET)"
@@ -48,11 +66,13 @@ experience:
         - "**Project:** Development of computational tools for the early detection of cognitive deficits using predictions based on visual and manual trajectories."
         - "**Predictive Modeling:** Application of Machine Learning to classify and understand the algorithm behind complex task execution in patients. Feature engineering derived from high-precision measurements (hand & eye tracking)."
         - "**Experimental Web Development:** Implementation of remote cognitive assessments via webcam eye-tracking, developing custom browser-based data capture solutions."
+        - "**Visiting Ph.D. Student:** Global Brain Health Institute, Trinity College Dublin, Ireland (May 2024), where I presented my work to researchers and Ph.D. and postdoctoral students."
         - "*Funding: CONICET Doctoral Fellowship.*"
       es:
         - "**Proyecto:** Desarrollo de herramientas computacionales para la detección temprana de déficits cognitivos mediante predicciones basadas en trayectorias visuales y manuales."
         - "**Modelado Predictivo:** Uso de Machine Learning para clasificar y entender el algoritmo detrás de la ejecución de tareas complejas en pacientes. Ingeniería de features a partir de mediciones de alta precisión (hand & eye tracking)."
         - "**Desarrollo Web Experimental:** Implementación de evaluaciones cognitivas remotas mediante eye-tracking por cámara web, desarrollando soluciones para capturar datos en el navegador."
+        - "**Estadía como Doctorando Visitante:** Global Brain Health Institute, Trinity College Dublin, Irlanda (mayo 2024), donde presenté mi trabajo ante investigadores, doctorandos y posdoctorandos."
         - "*Financiamiento: Beca de Doctorado CONICET.*"
 
   - id: "data_scientist_caf"
@@ -120,10 +140,10 @@ experience:
     highlights:
       en:
         - "**Machine Learning Instructor:** Teacher in the Cognitive Neurosciences Diploma (NeuroTransmitiendo). Teaching Assistant for \"Thesis Workshop I\" (Master's in Data Mining and Knowledge Discovery, UBA)."
-        - "**Programming Instructor:** Teacher and material developer for Python courses (**Instituto Humai**). Instructor of *Data Wrangling* and *Data Visualization with Python* (**Instituto CPE**, remote, Uruguay), and the \"Data Analysis and Visualization with Python\" course (**SAN** 2022)."
+        - "**Programming Instructor:** Teacher and material developer for Python courses (**Instituto Humai**). Instructor of *Data Wrangling* and *Data Visualization with Python* (**Instituto CPE**, remote, Uruguay), the \"Data Analysis and Visualization with Python\" course (**SAN** 2022), and \"Exactas Programa\" (Python, FCEyN-UBA, 2022)."
       es:
         - "**Docencia en Machine Learning:** Docente en la Diplomatura en Neurociencias Cognitivas (NeuroTransmitiendo). Docente auxiliar en el \"Taller de Tesis I\" (Maestría en Data Mining, UBA)."
-        - "**Docencia en Programación:** Docente y desarrollador de material en cursos de Python (**Instituto Humai**). Instructor de *Data Wrangling* y *Visualización de datos con Python* (**Instituto CPE**, remoto, Uruguay), y del curso \"Análisis y visualización de datos con Python\" (**SAN** 2022)."
+        - "**Docencia en Programación:** Docente y desarrollador de material en cursos de Python (**Instituto Humai**). Instructor de *Data Wrangling* y *Visualización de datos con Python* (**Instituto CPE**, remoto, Uruguay), del curso \"Análisis y visualización de datos con Python\" (**SAN** 2022) y de \"Exactas Programa\" (Python, FCEyN-UBA, 2022)."
 
   - id: "content_creator"
     title:
@@ -149,8 +169,8 @@ education:
         en: "**Ph.D. in Computer Science** | UBA (2020 - 2026)"
         es: "**Doctorado en Ciencias de la Computación** | UBA (2020 - 2026)"
       description:
-        en: "Topic: *Computational psychiatry: individual differences and identification of executive function deficits.*"
-        es: "Tema: *Psiquiatría computacional: diferencias individuales e identificación de déficits de funciones ejecutivas.*"
+        en: "Thesis: *Psiquiatría Computacional: Diferencias individuales e identificación de déficits en funciones ejecutivas a partir de patrones de trayectorias visuales y manuales.* Defended October 2026 with highest honors (Sobresaliente)."
+        es: "Tesis: *Psiquiatría Computacional: Diferencias individuales e identificación de déficits en funciones ejecutivas a partir de patrones de trayectorias visuales y manuales.* Defendida en octubre de 2026 con calificación Sobresaliente."
     - title:
         en: "**B.S. in Biological Sciences (Neurosciences track)** | UBA (2011 - 2019)"
         es: "**Licenciatura en Ciencias Biológicas (Orientación Neurociencias)** | UBA (2011 - 2019)"
@@ -175,12 +195,12 @@ education:
     es: "**Mentoría y Co-dirección de Tesis (Licenciatura en Ciencias de la Computación, UBA):**"
 
   mentorship:
-    - en: "**Francisco Figari:** *Applicability of remote web eye-tracking to neuropsychological diagnosis* (Defended 2022)."
-      es: "**Francisco Figari:** *Aplicabilidad de eye-tracking web remoto al diagnóstico neuropsicológico* (defendida 2022)."
-    - en: "**Agustín Penas:** *Automatic detection of eye-tracking events* (Defended 2026)."
-      es: "**Agustín Penas:** *Detección automática de eventos de eye-tracking* (defendida 2026)."
-    - en: "**Gianluca Capelo:** *Prediction of individual differences in executive functions using ML* (Defended 2026)."
-      es: "**Gianluca Capelo:** *Predicción de diferencias individuales en funciones ejecutivas mediante ML* (defendida 2026)."
+    - en: "**Francisco Figari:** *Aplicabilidad de eye tracking web remoto al diagnóstico de condiciones neuropsicológicas* (Defended 2022)."
+      es: "**Francisco Figari:** *Aplicabilidad de eye tracking web remoto al diagnóstico de condiciones neuropsicológicas* (defendida 2022)."
+    - en: "**Agustín Penas:** *Eye-tracking remoto: Detección automática de eventos y mejoras en la performance* (Defended 2026)."
+      es: "**Agustín Penas:** *Eye-tracking remoto: Detección automática de eventos y mejoras en la performance* (defendida 2026)."
+    - en: "**Gianluca Capelo:** *Predicción de funciones ejecutivas con aprendizaje automático: Estudios de caso en cohortes online y contexto clínico presencial* (Defended 2026)."
+      es: "**Gianluca Capelo:** *Predicción de funciones ejecutivas con aprendizaje automático: Estudios de caso en cohortes online y contexto clínico presencial* (defendida 2026)."
 
   jury_header:
     en: "**Thesis Committee Member (Jury):**"
@@ -207,16 +227,18 @@ publications_header:
   es: "*(Para la lista completa de papers y pósters referirse a Google Scholar)*"
 
 publications:
-  - en: "**Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Ibáñez, A., Petroni, A., Berrios, W., Fernández, M. C., & Kamienkowski, J. E. (2026). *Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the Trail Making Test.* In **Scientific Reports (Nature)**. [https://doi.org/10.1038/s41598-026-62955-9](https://doi.org/10.1038/s41598-026-62955-9)"
-    es: "**Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Ibáñez, A., Petroni, A., Berrios, W., Fernández, M. C., & Kamienkowski, J. E. (2026). *Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the Trail Making Test.* **Scientific Reports (Nature)**. [https://doi.org/10.1038/s41598-026-62955-9](https://doi.org/10.1038/s41598-026-62955-9)"
+  - en: "**Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Ibáñez, A., Petroni, A., Berrios, W., Fernández, M. C., & Kamienkowski, J. E. (2026). *Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the Trail Making Test.* In **Scientific Reports (Nature)**, 16. [https://doi.org/10.1038/s41598-026-62955-9](https://doi.org/10.1038/s41598-026-62955-9)"
+    es: "**Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Ibáñez, A., Petroni, A., Berrios, W., Fernández, M. C., & Kamienkowski, J. E. (2026). *Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the Trail Making Test.* **Scientific Reports (Nature)**, 16. [https://doi.org/10.1038/s41598-026-62955-9](https://doi.org/10.1038/s41598-026-62955-9)"
   - en: "Verón, G. L., **Juantorena, G. E.**, Keller, G., Crivelli, L., & Kamienkowski, J. E. (2026). *Eye tracking as a diagnostic tool in Alzheimer's disease, mild cognitive impairment, and related dementias: a systematic review.* In **Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring**, 18(1), e70238."
     es: "Verón, G. L., **Juantorena, G. E.**, Keller, G., Crivelli, L., & Kamienkowski, J. E. (2026). *Eye tracking as a diagnostic tool in Alzheimer's disease, mild cognitive impairment, and related dementias: a systematic review.* **Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring**, 18(1), e70238."
-  - en: "Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* In **Alzheimer's & Dementia**, 20(S2), e087333."
-    es: "Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* **Alzheimer's & Dementia**, 20(S2), e087333."
+  - en: "**Juantorena, G. E.**, Capelo, G., & Kamienkowski, J. E. (2026). *Beyond completion time: predicting individual differences in executive functions using cursor trajectory features in an online Trail Making Test.* In **bioRxiv**."
+    es: "**Juantorena, G. E.**, Capelo, G., & Kamienkowski, J. E. (2026). *Beyond completion time: predicting individual differences in executive functions using cursor trajectory features in an online Trail Making Test.* **bioRxiv**."
   - en: "**Juantorena, G. E.**, Gauder, L., Laciana, P., Ferrer, L., & Kamienkowski, J. E. (2025). *DataPruebas: An Online Platform for Data Collection.* In **Argentine Symposium on Artificial Intelligence and Data Science (ASAID 2025)-JAIIO 54**."
     es: "**Juantorena, G. E.**, Gauder, L., Laciana, P., Ferrer, L., & Kamienkowski, J. E. (2025). *DataPruebas: An Online Platform for Data Collection.* **Simposio Argentino de Inteligencia Artificial y Ciencia de Datos (ASAID 2025)-JAIIO 54**."
-  - en: "**Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* In **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications)."
-    es: "**Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications)."
+  - en: "Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* In **Alzheimer's & Dementia**, 20(S2), e087333."
+    es: "Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* **Alzheimer's & Dementia**, 20(S2), e087333."
+  - en: "**Juantorena, G. E.**, Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* In **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications)."
+    es: "**Juantorena, G. E.**, Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications)."
   - en: "**Juantorena, G. E.**, Figari, F., Petroni, A., & Kamienkowski, J. E. (2023). *Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study.* In **bioRxiv**."
     es: "**Juantorena, G. E.**, Figari, F., Petroni, A., & Kamienkowski, J. E. (2023). *Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study.* **bioRxiv**."
   - en: "Linari, I.\\*, **Juantorena, G. E.\\***, Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2022). *Unveiling Trail Making Test: visual and manual trajectories indexing multiple executive processes.* In **Scientific Reports (Nature)**, 12(1), 14265. (\\*Shared first authorship)."

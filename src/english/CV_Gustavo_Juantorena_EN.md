@@ -139,6 +139,8 @@ Interdisciplinary Data Scientist and Neuroscientist with a Ph.D. in Computer Sci
 
 *   **Poster session judge**, *Second South American NLP School: Natural Language Processing and AI in South America* (Ciudad Universitaria, Buenos Aires, Argentina, August 2026).
 
+*   **Organizing team**, Machine Learning competitions of the *Escuela de Ciencias Informáticas (ECI)* (Department of Computer Science, FCEyN, UBA, 2022, 2023 and 2024).
+
 
 
 ---

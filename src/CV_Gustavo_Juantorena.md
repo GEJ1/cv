@@ -139,6 +139,8 @@ Data Scientist y Neurocientífico con enfoque interdisciplinario, Doctor en Cien
 
 *   **Jurado de la sesión de pósters**, *Second South American NLP School: Natural Language Processing and AI in South America* (Ciudad Universitaria, Buenos Aires, Argentina, agosto de 2026).
 
+*   **Parte de la organización**, competencias de Machine Learning de la *Escuela de Ciencias Informáticas (ECI)* (Departamento de Computación, FCEyN, UBA, 2022, 2023 y 2024).
+
 
 
 ---

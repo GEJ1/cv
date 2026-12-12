@@ -152,19 +152,21 @@ Data Scientist y Neurocientífico con enfoque interdisciplinario, Doctor en Cien
 
 1.  **Juantorena, G. E.**, Capelo, G., Leon Vallejos, B. D., Ibáñez, A., Petroni, A., Berrios, W., Fernández, M. C., & Kamienkowski, J. E. (2026). *Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the Trail Making Test.* **Scientific Reports (Nature)**, 16. [https://doi.org/10.1038/s41598-026-62955-9](https://doi.org/10.1038/s41598-026-62955-9)
 
-2.  Verón, G. L., **Juantorena, G. E.**, Keller, G., Crivelli, L., & Kamienkowski, J. E. (2026). *Eye tracking as a diagnostic tool in Alzheimer's disease, mild cognitive impairment, and related dementias: a systematic review.* **Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring**, 18(1), e70238.
+2.  Ruarte, G., **Juantorena, G.**, González, J., & Kamienkowski, J. E. (2026). *Pyxations: organizing, parsing, and analyzing eye-movement data using Python.* **Journal of Open Source Software**, 11(128), 10899. [https://doi.org/10.21105/joss.10899](https://doi.org/10.21105/joss.10899)
 
-3.  **Juantorena, G. E.**, Capelo, G., & Kamienkowski, J. E. (2026). *Beyond completion time: predicting individual differences in executive functions using cursor trajectory features in an online Trail Making Test.* **bioRxiv**.
+3.  Verón, G. L., **Juantorena, G. E.**, Keller, G., Crivelli, L., & Kamienkowski, J. E. (2026). *Eye tracking as a diagnostic tool in Alzheimer's disease, mild cognitive impairment, and related dementias: a systematic review.* **Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring**, 18(1), e70238.
 
-4.  **Juantorena, G. E.**, Gauder, L., Laciana, P., Ferrer, L., & Kamienkowski, J. E. (2025). *DataPruebas: An Online Platform for Data Collection.* **Simposio Argentino de Inteligencia Artificial y Ciencia de Datos (ASAID 2025)-JAIIO 54**.
+4.  **Juantorena, G. E.**, Capelo, G., & Kamienkowski, J. E. (2026). *Beyond completion time: predicting individual differences in executive functions using cursor trajectory features in an online Trail Making Test.* **bioRxiv**.
 
-5.  Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* **Alzheimer's & Dementia**, 20(S2), e087333.
+5.  **Juantorena, G. E.**, Gauder, L., Laciana, P., Ferrer, L., & Kamienkowski, J. E. (2025). *DataPruebas: An Online Platform for Data Collection.* **Simposio Argentino de Inteligencia Artificial y Ciencia de Datos (ASAID 2025)-JAIIO 54**.
 
-6.  **Juantorena, G. E.**, Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications).
+6.  Belloli, L., Keller, G., Carello, A., Gauder, L., **Juantorena, G. E.**, Corvalan, N., Allegri, R. F., Crivelli, L., & Fernández Slezak, D. (2024). *Multi-modal AI screening for MCI and Alzheimer's Disease: results from an Argentine Cohort.* **Alzheimer's & Dementia**, 20(S2), e087333.
 
-7.  **Juantorena, G. E.**, Figari, F., Petroni, A., & Kamienkowski, J. E. (2023). *Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study.* **bioRxiv**.
+7.  **Juantorena, G. E.**, Berrios, W., Fernández, M. C., Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2024). *Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment.* **ETRA '24** (ACM Symposium on Eye Tracking Research and Applications).
 
-8.  Linari, I.\*, **Juantorena, G. E.\***, Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2022). *Unveiling Trail Making Test: visual and manual trajectories indexing multiple executive processes.* **Scientific Reports (Nature)**, 12(1), 14265. (\*Primera autoría compartida).
+8.  **Juantorena, G. E.**, Figari, F., Petroni, A., & Kamienkowski, J. E. (2023). *Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study.* **bioRxiv**.
+
+9.  Linari, I.\*, **Juantorena, G. E.\***, Ibáñez, A., Petroni, A., & Kamienkowski, J. E. (2022). *Unveiling Trail Making Test: visual and manual trajectories indexing multiple executive processes.* **Scientific Reports (Nature)**, 12(1), 14265. (\*Primera autoría compartida).
 
 
 ---
